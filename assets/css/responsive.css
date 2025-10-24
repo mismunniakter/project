@@ -1,0 +1,118 @@
+
+@media (max-width: 768px) {
+    #nav{
+        padding: 10px !important;
+        
+    }
+  
+    #nav.menu_btn{
+        background-color: transparent;
+        color: rgb(38, 179, 38);
+        line-height: 0;
+        padding: 5px;
+    }       
+    .offcanvas{
+        max-width: 80%;
+    }
+    #banner .cotains{
+        text-align: center;
+        padding: 30px 10px;
+    }
+    #banner .cotains h4{
+        justify-content: center;
+    }
+    #banner .cotains h2{
+        font-size: 42px;
+    }
+     #banner .cotains p{
+        font-size: 16px;
+    }
+    #banner .btns a:last-child{
+        margin-left: 0;
+        margin-top: 20px;
+    }
+    #card.row{
+        margin-top: 3px;
+    }
+    #about .ellipse{
+        display: none;
+    }
+    #about .contains{
+        padding: 20px;
+    }
+    #about img{
+        transform: rotateY(-180deg);
+    }
+    #about{
+    background: linear-gradient(to bottom,#FFCC00,#FFF5CB);
+    }
+    #branding{
+        padding: 0 15px;
+    }
+    #branding .contains a{
+        padding: 10px;
+        margin-bottom: 5px;
+    }
+    #design {
+        padding: 30px 0;
+    }
+    #design  .details {
+        text-align: center !important;
+        margin-top: 20px;
+        padding: 20px 0;
+    }
+    #design .details h4 {
+        font-size: 35px;
+        text-align: left;
+        
+    } 
+    design .details p {
+        font-size: 14px;
+        text-align: left;
+        text-align: justify;
+    }
+    #working h2 {
+        font-size: 42px;
+        font-weight: 500;
+
+    }
+
+    #experience {
+    padding: 30px 0 30px 50px;
+    } 
+    #experience .tittle::before {   
+    top: -16px;
+    left: -38px;
+
+    }
+    #experience .tittle::after {
+    top: -5px;
+    left: -28px;
+    
+    }
+    #experience .tittle .linebar{
+    height: 130%;
+    border: 1px dashed;
+    color: #353535;
+    position: absolute;
+    top: 10px;
+    left: -18px ;
+    
+    }
+    #skill .details h4{
+        margin-top: 30px;
+    }
+    #skill .details a{
+        padding: 20px;
+        margin-bottom: 20px;
+    }
+    #skill .nav-tabs button{
+        padding: 30px ;
+        
+    }
+    #marketing .hero{
+        margin-left: 0 !important;
+        padding-right: 50px !important;
+    }
+   
+}

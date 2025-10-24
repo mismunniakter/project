@@ -1,0 +1,509 @@
+:root{
+    --font-family:"poppins",sans-serif;
+    --second-family:"PT Sans",sans-serif;
+    --third-family:"Potta One",sans-serif;
+}
+body{
+    font-family: var(--font-family);
+}
+#nav ul li a{
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 15px;
+    line-height: 200%;
+    color: #353535;
+    padding: 18px 23px;
+    text-transform: uppercase;
+    position: relative;
+}
+#nav ul li a::after{
+    content:"" ;
+    position: absolute;
+    width:0%;
+    height: 2px;
+    background-color: rgb(37, 185, 37);
+    left: 0;
+    bottom: 0;
+    visibility: hidden;
+    opacity: 0;
+    
+}
+#nav ul li a:hover::after{
+    visibility: visible;
+    opacity: 1;
+    width: 100%;
+    transition: 0.3s;
+
+}
+#banner h4{
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 24px;
+    color: #353535;
+}
+#banner{
+    padding: 30px 0;
+}
+#banner h2{
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 64px;
+    color: #353535;
+}
+#banner p{
+     font-family: var(--font-family);
+    color: #353535;
+    font-weight: 400;
+    font-size: 18px;
+}
+#banner .btns a:first-child{
+    background-color: rgb(229, 208, 22);
+    padding: 16px 46px;
+    display: inline-flex;
+    align-items: center;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 20px;
+    line-height: 0;
+}
+#banner .btns a:first-child span{
+    margin-left: 12px;
+}
+#banner .btns a:last-child{
+    background-color: transparent;
+    outline: 1px solid #353535;
+    padding: 16px 46px;
+    display: inline-flex;
+    align-items: center;
+    color: #353535;
+    text-decoration: none;
+    border-radius: 20px;
+    line-height: 0;
+    margin-left: 15px;
+}
+#banner.btns a:last-child span{
+    margin-left: 12px;
+}
+#about{
+    background: linear-gradient(to right,#FFCC00,#FFF5CB);
+}
+#about .container{
+    position: relative;
+
+}
+#about .contains h2{
+    font-family: var(--font-family);
+    font-weight: 700;
+    font-size: 50px;
+    color: #353535;
+}
+#about .contains p{
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 190%;
+    color: #353535;
+}
+#about .contains a{
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 180%;
+    color: #353535;
+    text-decoration: none;
+    outline: 1px solid #353535;
+    padding: 17px 44px;
+    display: inline-block;
+    border-radius: 20px;
+}
+#about .contains a:hover{
+    background: #FFCC00;
+    color:#fff;
+    outline: none;
+}
+#about .ellipse{
+   position: absolute;
+   right: 0;
+   bottom: 0;
+
+}
+#card{
+    font-family: var(--font-family);
+    border-radius: 10px;
+    align-items: center;
+    text-align: center;
+    padding: 40px;
+}
+#branding .container{
+    background: linear-gradient(to right,#FFCC00,#FFF5CB);
+    border-radius: 30px;
+    position: relative;
+}
+#branding .contains h2{
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 50px;
+    color: #353535;
+}
+#branding .contains p{
+     font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 20px;
+    color: #353535;
+}
+#branding .contains a{
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 180%;
+    color: #353535;
+    text-decoration: none;
+    outline: 1px solid #353535;
+    padding: 17px 44px;
+    display: inline-block;
+    border-radius: 20px;
+}
+#branding .contains a:hover{
+    background: #FFCC00;
+    color:#fff;
+    outline: none;
+}
+#branding .ellipse{
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    top: 0;
+}
+#branding .line{
+    position: absolute;
+    bottom: 0;
+    right: 0;
+}
+#design{
+    padding: 40px 0;
+}
+#design .small_box{
+    box-shadow: 0 4px 30px 0 #0000002d;
+    background: #fff;
+    padding: 15px;
+    border-radius: 20px;
+}
+#design .small_box h5{
+    font-family: var(--font-family);
+    font-weight: 600;
+    line-height: 180%;
+    font-size: 18px;
+    color: #353535;
+    margin-bottom: 0;
+
+}
+#design .small_box p{
+    font-family: var(--font-family);
+    font-weight: 400;
+    line-height: 180%;
+    font-size: 14px;
+    color: #353535;
+    margin-bottom: 0;
+
+}
+#design .details h4{
+    font-family: var(--second-family);
+    font-weight: 550;
+    font-size: 50px;
+    text-align: right;
+    color: #353535;
+
+}
+#design .details p{
+    font-family: var(--second-family);
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 190%;
+    text-align: left;
+    color: #353535;
+}
+#design .count h3{
+    font-family: var(--second-family);
+    font-weight: 700;
+    font-size: 40px;
+    text-align: right;
+    color: #353535;
+
+}
+#design .count span{
+    font-family: var(--second-family);
+    font-weight: 400;
+    font-size: 20px;
+    text-align: right;
+    color: #353535;
+
+}
+#working{
+    
+     text-align: center;
+}
+
+
+#experience {
+    padding-top: 100px;
+}
+#experience.container h4{
+    font-family: var(--font-family);
+    font-weight: 500;
+    line-height: 180%;
+    font-size: 18px;
+    color: #353535;
+}
+#experience.container p{
+    font-family: var(--font-family);
+    font-weight: 200;
+    line-height: 180%;
+    font-size: 14px;
+    color: #353535;
+}
+#experience .tittle{
+    position: relative;
+}
+#experience .tittle::before{
+    content: "";
+    position: absolute;
+    width: 42px;
+    height: 42px;
+    background: #fff;
+    border-radius: 50%;
+    border: 1px dashed #353535;
+    top: -16px;
+    left: -110px;
+    z-index: 1;
+}
+#experience .tittle::after{
+    content: "";
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    background: #52ab70;
+    border-radius: 50%;
+    border: 1px dashed #353535;
+    top: -5px;
+    left: -100px;
+    z-index: 3;
+    
+}
+#experience .tittle .linebar{
+    height: 100%;
+    border: 1px dashed;
+    color: #353535;
+    position: absolute;
+    top: 10px;
+    left: -90px ;
+}
+#skill .details h4{
+    font-family: var(--second-family);
+    font-weight: 600;
+    font-size: 50px;
+    color: #353535;
+}
+#skill .details p{
+    font-family: var(--second-family);
+    font-weight: 200;
+    font-size: 20px;
+    line-height: 180%;
+    color: #353535;
+
+
+}
+#skill .details a{
+    background-color: #FFCC00;
+    outline: 1px solid #353535;
+    padding: 16px 46px;
+    display: inline-flex;
+    align-items: center;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 20px;
+    line-height: 0;
+    margin-left: 15px;
+    margin-top: 10px;
+}
+#skill .nav-tabs{
+    border-bottom: none;
+}
+#skill .nav-tabs button{
+    font-family: var(--font-family);
+    font-weight: 300;
+    font-size: 18px;
+    line-height: 180%;
+    text-align: center;
+    color: #353535;
+    padding: 16px 65px;
+    display: inline-block;
+    border-radius: 20px;
+   
+}
+#skill .nav-tabs button.active {
+    border: 1px solid #000;
+}
+#skill .progress{
+    background-color: #d9d9d9;
+    height: 6px;
+}
+#skill .progress .progress-bar{
+    background-color: #F16500;
+
+}
+#skill .tab-content{
+    margin-top: 51px;
+}
+#skill .progress_heading span:first-child{
+    font-family: var(--font-family);
+    font-weight: 600;
+    line-height: 180%;
+    font-size: 18px;
+    color: #353535;
+    margin-bottom: 11px;
+
+}
+#skill .progress_heading span:last-child{
+    color: #F16500;
+
+}
+#services .container{
+    background: #FFF7D5;
+}
+#services .container .well h4 {
+     font-family: var(--second-family);
+    font-weight: 600;
+    font-size: 40px;
+    text-align: center;
+    color: #353535;
+    padding: 5px;
+}
+#services .container .well p{
+    font-family: var(--second-family);
+    font-weight: 200;
+    font-size: 20px;
+    line-height: 90%;
+    text-align: center;
+    color: #353535;
+    right: 50px;
+
+}
+#services .common{
+    padding: 20px;
+}
+#services .design img{
+    margin-bottom: 20px;
+}
+#services .design{
+    padding: 40px 40px;
+    
+}
+#services .card{
+    border-radius: 12px;
+    align-items: center;
+    text-align: center;
+    padding: 30px
+   
+}
+#services .card h4{
+     font-family: var(--font-family);
+     font-weight: 500;
+    font-size: 30px;
+    text-align: center;
+    color: #353535;
+
+}
+#services .card p{
+     font-family: var(--font-family);
+     font-weight: 300;
+    font-size: 18px;
+    text-align: center;
+    color: #353535;
+
+}
+#services .ux{
+    background: linear-gradient(to right,#FFCC00,#FFF5CB); ;
+}
+#client .common h3{
+      font-family: var(--font-family);
+     font-weight: 500;
+     font-size: 40px;
+     color: #353535;
+     text-align: left;
+     margin-left: 11px;
+
+}
+#client .common p{
+    font-family: var(--font-family);
+     font-weight: 300;
+     font-size: 18px;
+     line-height: 180%;
+     color: #7A7A7A;
+     padding: 20px;
+
+}
+#client .easy h4{
+     font-family: var(--font-family);
+     font-weight: 500;
+     font-size: 40px;
+     color: #353535;
+     margin-left: 13px;
+
+}
+
+#client .easy p{
+     font-family: var(--font-family);
+     font-weight: 300;
+     font-size: 18px;
+     line-height: 180%;
+     color: #7A7A7A;
+     padding: 20px;
+
+}
+#marketing .blog{
+    font-family: var(--font-family);
+     font-weight: 800;
+     font-size: 50px;
+     color: #353535;
+    text-align: right;
+}
+#marketing .man{
+    padding: 90px;
+}
+#marketing .john p{
+     font-family: var(--font-family);
+     font-weight: 300;
+     font-size: 18px;
+     line-height: 180%;
+     color: #7A7A7A;
+     padding: 20px;
+
+}
+#marketing .john h5{
+     font-family: var(--font-family);
+     font-weight: 500;
+     font-size: 20px;
+     color: #353535;
+     margin-left: 13px;
+
+}
+
+
+
+
+
+   
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
